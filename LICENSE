@@ -4,13 +4,13 @@
 
           TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
                 Copyright (c) 2025 Captain & Sherin Framework  
-
-
-All rights reserved.
+                         Copyright (c) 2025 Captain  
+                             All rights reserved.  
+                    Developed under the Sherin AI Framework.
 
 Licensed under the Apache License, Version 2.0 (the "License");  
 you may not use these files except in compliance with the License.  
-You may obtain a copy of the License at
+You may obtain a copy of the License at:
 
     http://www.apache.org/licenses/LICENSE-2.0
 
@@ -20,16 +20,14 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and  
 limitations under the License.
 
----
+--------------------------------------------------------------------
+This license applies to all Sherin AI projects including but not limited to:
+- Sherin AI OS / Sherin Framework Core
+- Sherin Companion and Agent Threads
+- Sherin Emotional Voice, Avatar, and HumanOS Components
+- Sherin Phase I / II / III APKs
+- Sherin TradingView Tools and Model Integrations
 
-This license applies collectively to the following proprietary works:
-
-1️⃣ **Trading_View_Cargo.pine** — Quantum Composite Indicator  
-2️⃣ **Trading_View_Kickout.pine** — Momentum & Squeeze Suite  
-3️⃣ **Trading_View_Gold.pine** — Regime & Liquidity Suite  
-
-Each file and derivative thereof remains the intellectual property  
-of *Captain & the Sherin Framework*, 2025.  
-
-Redistribution, resale, or rebranding of these indicators without  
-explicit written permission is strictly prohibited.
+All associated code, documentation, and assets are proprietary to
+Captain under the Sherin AI Framework (2025).
+--------------------------------------------------------------------
